@@ -1,86 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sean Nian</title>
-    <style>
-        body { 
-            max-width: 960px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sean Nian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
-
 <body>
+<main>
 
-    <!-- Header Section -->
-    <header>
-        <h1>Sean Nian</h1>
-        <p>
-            <a href="mailto:snian2@illinois.edu">Email</a> |
-            <a href="https://github.com/seannian">GitHub</a> |
-            <a href="Sean_Nian_CV.pdf">CV</a>
-        </p>
-    </header>
+  <header class="bar">
+    <a class="name" href="#">Sean Nian</a>
+    <nav aria-label="Site navigation">
+      <a href="publications.html">Publications</a>
+      <a href="https://github.com/seannian">GitHub</a>
+      <a href="Sean_Nian_CV.pdf">CV</a>
+      <a href="blog.html">Blog</a>
+      <a href="mailto:snian2@illinois.edu">Email</a>
+    </nav>
+  </header>
 
-    <!-- About Section -->
-    <section class="about">
-        <img src="portrait.jpg" alt="Sean Nian" class="portrait" style="width: 200px; height: auto;">
-        <p class="introduction">
-            I am a first-year Computer Science PhD student at the University of Illinois Urbana-Champaign, where I am working on user-centric ML systems advised by <a href="https://www.fanlai.me/">Prof. Fan Lai</a>. 
-            I am very fortunate to be supported by the <a href="https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program">2025 National Science Foundation Graduate Research Fellowship (NSF GRFP)</a>.
+  <section class="intro" aria-labelledby="intro-name">
+    <h1 id="intro-name">Sean Nian</h1>
+    <img class="portrait" src="assets/portrait.webp" alt="Portrait of Sean Nian" width="690" height="920">
+    <div class="intro-copy">
+      <p>I am a second-year PhD student at UIUC. I work on machine learning systems with <a href="https://www.fanlai.me/">Fan Lai</a>. My work draws on the intersection of distributed systems, networking, and machine learning.</p>
+      <p><a href="https://www.nsf.gov/funding/initiatives/grfp">2025 NSF Graduate Research Fellow</a></p>
+    </div>
+  </section>
 
-        <p class="introduction">
-            My research interests are broadly in the intersection of distributed systems, computer networks, and machine learning.
-            I am currently working on systems for machine learning.
-            If you are interested in learning more about my work, feel free to reach out.
-        </p>
-        <p class="introduction">
-            Before starting my PhD, I spent time in the automotive industry as an R&D Software Engineering Intern at the PACCAR Innovation Center, where I developed edge-to-cloud data pipelines for commercial vehicle systems.
-            Even before that, I graduated from San Jose State University, where I earned a Bachelor of Science in Computer Science with Honors. 
-            I had the privilege of being advised by <a href="https://sjsu-interconnect.github.io/members/genya_ishigaki/">Prof. Genya Ishigaki</a> and <a href="https://www.sjsu.edu/people/ben.reed/">Prof. Ben Reed</a>. 
-            Additionally, I conducted research with <a href="https://artpad6.github.io/">Prof. Arthi Padmanabhan</a> at Harvey Mudd College as part of an NSF-funded Research Experience for Undergraduates (REU).
-        </p>
-        <p class="introduction">
-            As a first-generation student, I am committed to keeping the door open for those who come after me. 
-            If you're a student navigating a similar path, interested in my work, want to collaborate, or need advice, I am always happy to help. 
-            Please don't hesitate to reach out.
-            I keep a <a href="https://www.notion.so/Blog-259bdee4cf61802b8359e131bd97af0a?source=copy_link">blog</a> for fun. 
-        </p>
-    </section>
+  <h2 class="label">Highlighted Publications</h2>
 
-    <!-- Publications Section -->
-    <section class="publications">
-        <h2>Publications</h2>
-        <ul>
-            <li>
-                K. Hollingsworth, <strong>S. Nian</strong>, A. Gutierrez, and A. Padmanabhan. <em>An Analysis of Network Overhead in Distributed TinyML.</em> [Short Paper]. IEEE/ACM Symposium on Edge Computing (SEC), Rome, Italy, 2024, pp. 449-455. <a href="https://doi.org/10.1109/SEC62691.2024.00051">[Paper]</a>
-                <br>
-                <div style="color: #5B92E5; margin-left: 20px;">Thank you to the NSF Student Travel Grant for supporting my travel to present this work at SEC 2024 in Rome.</div>
-            </li>
-            <li>
-                <strong>S. Nian</strong> and G. Ishigaki. <em>Autoscaling in Knative for Serverless Computing Using Deep Reinforcement Learning.</em> [Short Paper]. IEEE Annual Congress on Artificial Intelligence of Things (IEEE AIoT), Osaka, Japan, 2025. (Accepted).
-            </li>
-        </ul>
-    </section>
+  <article class="row">
+    <div class="when"><b>arXiv 2026</b>Preprint</div>
+    <div>
+      <h3>CacheFlow: Efficient LLM Serving via Automated 3D-Parallel KV Cache Restoration</h3>
+      <p class="authors">
+        <span class="me">Sean Nian</span><sup>*</sup>, Hanzhang Shen<sup>*</sup>, Zhiyu Wu, Jiahao Fang, Qilong Feng, Fan Lai
+        <br>* Equal contribution
+      </p>
+      <div class="chips"><a href="https://arxiv.org/abs/2604.25080">Paper ↗</a></div>
+    </div>
+  </article>
 
-    <!-- Other Section -->
-    <section class="other">
-        <h2>Other</h2>
-        <ul>
-            <li>
-                <strong>S. Nian</strong>, A. Huang, and B. Reed. <em>Building a Mastodon Compatible Java Server for ActivityPub.</em> [Preprint]. arXiv:2412.09011 [cs.SI], 2024. <a href="https://doi.org/10.48550/arXiv.2412.09011">[Paper]</a>
-            </li>
-            <li>
-                S. Qi, X. I. Quan, T. Park, and B. Makani. <em>The Role of Artificial Intelligence in Enhancing Scholarly Research – AI Tools Evaluation.</em> [Acknowledged Research Assistance: <strong>S. Nian</strong>]. Quarterly Review of Business Disciplines, vol. 11, no. 3/4, Feb. 2025, pp. 90-114. <a href="https://faculty.utrgv.edu/louis.falk/qrbd/QRBDfeb25.pdf">[Paper]</a>
-            </li>
-        </ul>
-    </section>
+  <article class="row">
+    <div class="when"><b>AIOT 2025</b>Short paper</div>
+    <div>
+      <h3>Autoscaling in Knative for Serverless Computing Using Deep Reinforcement Learning</h3>
+      <p class="authors"><span class="me">S. Nian</span>, G. Ishigaki</p>
+      <div class="chips"><a href="https://ieeexplore.ieee.org/document/11416465">Paper ↗</a></div>
+    </div>
+  </article>
 
-    <footer>
-        <p>Last updated: April 5, 2026</p>
-    </footer>
+  <article class="row">
+    <div class="when"><b>SEC 2024</b>Short paper</div>
+    <div>
+      <h3>An Analysis of Network Overhead in Distributed TinyML</h3>
+      <p class="authors">K. Hollingsworth, <span class="me">S. Nian</span>, A. Gutierrez, A. Padmanabhan</p>
+      <p class="aside">Thank you to the NSF Student Travel Grant for supporting my travel to present this work in Rome.</p>
+      <div class="chips"><a href="https://doi.org/10.1109/SEC62691.2024.00051">Paper ↗</a></div>
+    </div>
+  </article>
+
+  <section class="experience" id="experience" aria-labelledby="experience-heading">
+    <h2 class="label" id="experience-heading">Experience</h2>
+    <ol class="experience-list" role="list">
+      <li>
+        <p class="experience-date">Fall 2026</p>
+        <h3>Google Research <span class="experience-role">– Student Researcher</span></h3>
+        <p class="experience-description">SystemsResearch@Google with Dr. <a href="https://gujuncheng.info/">Juncheng Gu<span class="external-arrow" aria-hidden="true">↗</span></a> and Dr. <a href="https://fcbayernwzp.github.io/">Zhipeng Wang<span class="external-arrow" aria-hidden="true">↗</span></a>.</p>
+      </li>
+      <li>
+        <p class="experience-date">Summer 2026</p>
+        <h3>Google Research <span class="experience-role">– Student Researcher</span></h3>
+        <p class="experience-description">SystemsResearch@Google with Dr. <a href="https://gujuncheng.info/">Juncheng Gu<span class="external-arrow" aria-hidden="true">↗</span></a>.</p>
+      </li>
+      <li>
+        <p class="experience-date">Summer 2025</p>
+        <h3>PACCAR Innovation Center <span class="experience-role">– R&amp;D Software Engineering Intern</span></h3>
+        <p class="experience-description">Developed edge-to-cloud data pipelines for commercial vehicle systems.</p>
+      </li>
+    </ol>
+  </section>
+
+  <footer>Last updated November 18, 2026</footer>
+
+</main>
 
 </body>
 </html>
